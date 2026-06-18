@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контакты — A-FIT</title>
+  <meta name="description" content="Контакты фитнес-клуба A-FIT: адрес, телефон, часы работы и запись на тренировку." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">A<b>·</b>FIT</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="napravleniya.html">Направления</a></li>
+        <li><a href="ceny.html">Цены</a></li>
+        <li><a href="kontakty.html" class="active">Контакты</a></li>
+      </ul>
+      <a href="#zapis" class="btn btn-lime">Записаться</a>
+    </div>
+  </header>
+
+  <section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80')">
+    <div class="wrap">
+      <span class="kicker">Как нас найти</span>
+      <h1>Контакты</h1>
+      <p>Приходи на первую тренировку — поможем выбрать направление.</p>
+    </div>
+  </section>
+
+  <section id="zapis">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="row"><span>Адрес</span>г. Москва, ул. Спортивная, 5</div>
+          <div class="row"><span>Телефон</span>+7 (900) 765-43-21</div>
+          <div class="row"><span>Часы работы</span>Пн–Чт 5:30–22:00 · Пт 5:30–21:00 · Сб–Вс 8:00–20:00</div>
+          <div class="row"><span>Почта</span>hello@a-fit.ru</div>
+        </div>
+        <div class="form">
+          <h3>Записаться на тренировку</h3>
+          <form id="signup">
+            <input type="text" placeholder="Как тебя зовут" required />
+            <input type="tel" placeholder="Телефон" required />
+            <button type="submit" class="btn btn-lime">Записаться</button>
+          </form>
+        </div>
+      </div>
+      <div class="map">
+        <iframe src="https://maps.google.com/maps?q=Moscow%20city%20center&t=&z=14&ie=UTF8&iwloc=&output=embed" loading="lazy" title="Карта"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div>© <span id="year"></span> Фитнес-клуб A-FIT</div>
+      <div>Пн–Чт 5:30–22:00 · Пт 5:30–21:00 · Сб–Вс 8:00–20:00</div>
+      <div><a href="kontakty.html">Контакты</a></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
